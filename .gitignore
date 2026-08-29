@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Editors and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Local datasets and generated artifacts
+mnist.pkl.gz
+*.zip
+*.pdf
+*.pkl
+*.pickle
+
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Generated figures (source notebooks/scripts remain tracked)
+*.png
+*.jpg
+*.jpeg
